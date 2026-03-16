@@ -1,0 +1,17 @@
+# DVC и данные
+.dvc/cache
+.dvc/tmp
+data/processed/*
+data/raw/*
+*.dvc.lock
+
+# Модели и логи
+checkpoints/*
+*.pth
+
+# Python и PyCharm
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.env
